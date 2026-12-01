@@ -5,15 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="الموقع الشخصي لمطور الويب يزيد الروقي | عرض المهارات والمشاريع والخبرات"
+      content="يزيد فيحان الروقي | مهندس برمجيات ومطور ويب ومدرب تقني في البرمجة وتطوير الويب"
     />
-    <title>يزيد الروقي | مطور ويب متكامل</title>
+    <title>يزيد الروقي | مهندس برمجيات ومطور ويب</title>
 
     <!-- Fonts & Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap"
       rel="stylesheet"
     />
     <link
@@ -27,21 +27,38 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="#top" class="nav-brand">يزيد الروقي</a>
+        <ul class="nav-links">
+          <li><a href="#about">من أنا</a></li>
+          <li><a href="#experience">الخبرات</a></li>
+          <li><a href="#certifications">الشهادات</a></li>
+          <li><a href="#skills">المهارات</a></li>
+          <li><a href="#projects">المشاريع</a></li>
+          <li><a href="#contact">تواصل</a></li>
+        </ul>
+      </div>
+    </nav>
+
     <!-- Hero Section -->
-    <header class="hero text-center">
+    <header class="hero text-center" id="top">
       <div class="hero-content" data-aos="fade-up">
         <img
           src="photo.png"
-          alt="صورة شخصية"
+          alt="صورة يزيد الروقي"
           class="avatar"
           data-aos="zoom-in"
           data-aos-delay="300"
         />
-        <h1 class="mt-4" style="font-size: 3rem; font-weight: 700">
-          يزيد فيحان الروقي
-        </h1>
-        <p class="lead" style="font-size: 1.5rem; opacity: 0.9">
-          مطور ويب متكامل | تصميم وتطوير حلول رقمية مبتكرة
+        <h1 class="hero-name">يزيد فيحان الروقي</h1>
+        <p class="hero-name-en" dir="ltr">Yazeed Faihan Alruqi</p>
+        <p class="hero-role">
+          مهندس برمجيات | مطور واجهات خلفية | مطور ويب
+        </p>
+        <p class="hero-location">
+          <i class="fas fa-map-marker-alt"></i> المملكة العربية السعودية
         </p>
 
         <div class="social-icons">
@@ -49,6 +66,7 @@
             href="https://wa.me/966536474608"
             class="social-icon"
             target="_blank"
+            aria-label="واتساب"
             data-aos="fade-up"
             data-aos-delay="100"
           >
@@ -58,6 +76,7 @@
             href="https://linkedin.com/in/yazeed-alruqi"
             class="social-icon"
             target="_blank"
+            aria-label="لينكدإن"
             data-aos="fade-up"
             data-aos-delay="200"
           >
@@ -67,6 +86,7 @@
             href="https://github.com/YD511"
             class="social-icon"
             target="_blank"
+            aria-label="GitHub"
             data-aos="fade-up"
             data-aos-delay="300"
           >
@@ -75,6 +95,7 @@
           <a
             href="mailto:yazedy511@gmail.com"
             class="social-icon"
+            aria-label="البريد الإلكتروني"
             data-aos="fade-up"
             data-aos-delay="400"
           >
@@ -84,156 +105,257 @@
 
         <a
           href="cv.pdf"
-          download="السيرة_الذاتية_يزيد_الروقي.pdf"
+          download="Yazeed_Alruqi_CV.pdf"
           class="btn btn-download"
           data-aos="fade-up"
           data-aos-delay="500"
-          style="
-    margin-bottom: 12px;
-"
         >
-          <i class="fas fa-download mr-2"></i> تحميل السيرة الذاتية
+          <i class="fas fa-download"></i> تحميل السيرة الذاتية
         </a>
       </div>
     </header>
 
-    <!-- About Section -->
-    <section class="section">
-      <div class="container">
-        <h2 class="section-title" data-aos="fade-right">من أنا</h2>
-        <div class="about-content" data-aos="fade-up">
-          <p style="font-size: 1.1rem; line-height: 2; text-align: justify">
-            مطور ويب متخصص في إنشاء تطبيقات ويب حديثة وسريعة الاستجابة. أمتلك
-            خبرة في تطوير الواجهات الأمامية والخلفية باستخدام أحدث التقنيات مثل
-            PHP وLaravel. أحب تحويل الأفكار الإبداعية إلى واقع رقمي مع
-            التركيز على تجربة المستخدم وأداء التطبيق. حاصل على بكالوريوس في
-            هندسة البرمجة وتطوير الويب من كلية بريدة التقنية، مع شغف دائم لتعلم
-            التقنيات الجديدة وتحسين مهاراتي.
-          </p>
+    <!-- Stats -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat-card" data-aos="fade-up">
+          <span class="stat-number">2025</span>
+          <span class="stat-label">مدرب تقني منذ أغسطس</span>
+        </div>
+        <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+          <span class="stat-number">4.53</span>
+          <span class="stat-label">معدل الدبلوم من 5.00</span>
+        </div>
+        <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+          <span class="stat-number">10</span>
+          <span class="stat-label">دورات وشهادات</span>
+        </div>
+        <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+          <span class="stat-number">SCE</span>
+          <span class="stat-label">اعتماد الهيئة السعودية للمهندسين</span>
         </div>
       </div>
     </section>
 
-    <!-- Experience Section -->
-    <section class="section" style="background: rgba(241, 245, 249, 0.5)">
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-right">من أنا</h2>
+        <div class="about-content" data-aos="fade-up">
+          <p class="about-text">
+            مهندس برمجيات ومدرب تقني، حاصل على بكالوريوس هندسة البرمجيات
+            التطبيقية وتطوير الويب ودبلوم برمجة الحاسب. لدي خبرة في التدريب
+            التقني، وتطوير الواجهات الأمامية والخلفية للويب، والبرمجة، وأساسيات
+            قواعد البيانات. أتقن JavaScript وNode.js وExpress.js وMySQL وHTML
+            وCSS، ولدي خبرة في تطوير مشاريع الويب وإعداد المواد التدريبية
+            العملية. كُلّفت أيضاً برئاسة مركز الموهبة والابتكار في الكلية
+            التقنية.
+          </p>
+          <div class="languages">
+            <span class="languages-title"><i class="fas fa-language"></i> اللغات:</span>
+            <span class="language-pill">العربية</span>
+            <span class="language-pill">الإنجليزية</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section class="section section-alt" id="experience">
       <div class="container">
         <h2 class="section-title" data-aos="fade-right">خبراتي وتعليمي</h2>
         <div class="timeline">
           <div class="timeline-item" data-aos="fade-up">
             <div class="timeline-content">
-              <h3 style="color: var(--primary); margin-bottom: 0.5rem">
-                بكالوريوس هندسة البرمجة وتطوير الويب
-              </h3>
-              <p style="color: var(--accent); font-weight: 500">
-                كلية التقنية ببريدة | 2023 - 2025 
+              <span class="timeline-badge"><i class="fas fa-briefcase"></i> خبرة عملية</span>
+              <h3>مدرب تقني – البرمجة وتطوير الويب</h3>
+              <p class="timeline-meta">
+                شركة كليات التميز | الكلية التقنية بالليث | أغسطس 2025 – حتى الآن
               </p>
-              <ul style="margin-top: 1rem; padding-right: 1rem">
-                <li>تطوير تطبيقات الويب الحديثة</li>
-                <li>برمجة الويب الحديثة</li>
-                <li>تعلم مهارات جديدة</li>
-                <li>عمل مشاريع</li>
+              <h4 class="timeline-subtitle">أبرز الإنجازات</h4>
+              <ul>
+                <li>تكليفي برئاسة مركز الموهبة والابتكار في الكلية.</li>
+                <li>تنفيذ مبادرات تقنية تركّز على ابتكار المتدربين.</li>
+                <li>تنظيم أنشطة طلابية من خلال مركز الموهبة والابتكار.</li>
+              </ul>
+              <h4 class="timeline-subtitle">المهام الأساسية</h4>
+              <ul>
+                <li>تدريب المتدربين في البرمجة وتطوير الويب والخوارزميات وقواعد بيانات SQL.</li>
+                <li>إعداد المواد التدريبية والمقررات والتقييمات العملية ومشاريع التخرج.</li>
+                <li>متابعة التقدم الأكاديمي للمتدربين عبر نظامي بلاك بورد ورايات.</li>
               </ul>
             </div>
           </div>
 
           <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
             <div class="timeline-content">
-              <h3 style="color: var(--primary); margin-bottom: 0.5rem">
-                دبلوم برمجة الحاسب
-              </h3>
-              <p style="color: var(--accent); font-weight: 500">
-                كلية التقنية بالدوادمي | 2020 - 2022
+              <span class="timeline-badge"><i class="fas fa-graduation-cap"></i> بكالوريوس</span>
+              <h3>بكالوريوس هندسة البرمجيات التطبيقية وتطوير الويب</h3>
+              <p class="timeline-meta">الكلية التقنية ببريدة | 2025</p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="timeline-content">
+              <span class="timeline-badge"><i class="fas fa-graduation-cap"></i> دبلوم</span>
+              <h3>دبلوم برمجة الحاسب</h3>
+              <p class="timeline-meta">
+                الكلية التقنية بالدوادمي | المعدل 4.53 من 5.00 | 2022
               </p>
-              <ul style="margin-top: 1rem; padding-right: 1rem">
-                <li>أساسيات البرمجة وهياكل البيانات</li>
-                <li>أساسيات في برمجة الويب</li>
-                <li>أساسيات قواعد البيانات</li>
-              </ul>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Skills Section -->
-    <section class="section">
+    <!-- Certifications Section -->
+    <section class="section" id="certifications">
       <div class="container">
-        <h2 class="section-title" data-aos="fade-right">مهاراتي التقنية</h2>
+        <h2 class="section-title" data-aos="fade-right">الشهادات والدورات</h2>
+
+        <div class="featured-cert" data-aos="fade-up">
+          <div class="featured-cert-icon"><i class="fas fa-award"></i></div>
+          <div>
+            <span class="featured-cert-label">الاعتماد المهني</span>
+            <h3>أخصائي هندسة برمجيات</h3>
+            <p>الهيئة السعودية للمهندسين (SCE) | يونيو 2026</p>
+          </div>
+        </div>
+
+        <div class="cert-grid">
+          <div class="cert-card" data-aos="fade-up">
+            <h4>تدريب المدربين (TOT)</h4>
+            <span>2026</span>
+          </div>
+          <div class="cert-card" data-aos="fade-up">
+            <h4>مهارات التدريس في التعليم العالي</h4>
+            <span>2026</span>
+          </div>
+          <div class="cert-card" data-aos="fade-up">
+            <h4>دورة HTML</h4>
+            <span>لينكدإن | 2025</span>
+          </div>
+          <div class="cert-card" data-aos="fade-up">
+            <h4>تقنيات التعليم: المبادئ والاستراتيجيات والتطبيقات</h4>
+            <span>إدراك | 2025</span>
+          </div>
+          <div class="cert-card" data-aos="fade-up">
+            <h4>دورة تطوير تطبيقات الويب</h4>
+            <span>دروب | 2024</span>
+          </div>
+          <div class="cert-card" data-aos="fade-up">
+            <h4>دورة اللغة الإنجليزية</h4>
+            <span>الخليج للتدريب والتعليم | 2024</span>
+          </div>
+          <div class="cert-card" data-aos="fade-up">
+            <h4>إدخال البيانات ومعالجة النصوص</h4>
+            <span>معهد طريق النجاح للتدريب | 2023</span>
+          </div>
+          <div class="cert-card" data-aos="fade-up">
+            <h4>دورة الحاسب الآلي (شهر)</h4>
+            <span>معهد طريق النجاح للتدريب | 2023</span>
+          </div>
+          <div class="cert-card" data-aos="fade-up">
+            <h4>البرمجة بلغة Python (20 ساعة)</h4>
+            <span>الكلية التقنية بالدوادمي | 2022</span>
+          </div>
+          <div class="cert-card" data-aos="fade-up">
+            <h4>IT Essentials: عتاد وبرمجيات الحاسب</h4>
+            <span>Cisco | 2021</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-right">مهاراتي</h2>
         <div class="skills-container">
           <div class="skill-category" data-aos="fade-up">
-            <h3 style="color: var(--primary)">واجهات أمامية</h3>
+            <h3>تطوير الواجهات الأمامية</h3>
             <div class="skill-list">
               <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fab fa-html5"></i>
-                </div>
-                <span>HTML5</span>
+                <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                <span>HTML</span>
               </div>
               <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fab fa-css3-alt"></i>
-                </div>
-                <span>CSS3</span>
+                <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                <span>CSS</span>
               </div>
               <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fab fa-js"></i>
-                </div>
-                <span>JavaScript</span>
+                <div class="skill-icon"><i class="fab fa-js"></i></div>
+                <span>أساسيات JavaScript للواجهات</span>
               </div>
               <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fab fa-react"></i>
-                </div>
-                <span>React.js</span>
+                <div class="skill-icon"><i class="fab fa-bootstrap"></i></div>
+                <span>Bootstrap والتصميم المتجاوب</span>
               </div>
             </div>
           </div>
 
           <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
-            <h3 style="color: var(--primary)">واجهات خلفية</h3>
+            <h3>الواجهات الخلفية وقواعد البيانات</h3>
             <div class="skill-list">
               <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fab fa-php"></i>
-                </div>
-                <span>PHP</span>
+                <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+                <span>Node.js</span>
               </div>
               <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fab fa-laravel"></i>
-                </div>
-                <span>Laravel</span>
+                <div class="skill-icon"><i class="fas fa-server"></i></div>
+                <span>Express.js</span>
               </div>
               <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fas fa-database"></i>
-                </div>
-                <span>SQL</span>
+                <div class="skill-icon"><i class="fas fa-database"></i></div>
+                <span>MySQL</span>
+              </div>
+              <div class="skill-item">
+                <div class="skill-icon"><i class="fas fa-plug"></i></div>
+                <span>أساسيات RESTful API</span>
               </div>
             </div>
           </div>
 
           <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
-            <h3 style="color: var(--primary)">أدوات أخرى</h3>
+            <h3>أدوات التطوير</h3>
             <div class="skill-list">
               <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fab fa-git-alt"></i>
-                </div>
-                <span>Git & GitHub</span>
+                <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                <span>Git</span>
               </div>
               <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fas fa-mobile-alt"></i>
-                </div>
-                <span>التصميم المتجاوب</span>
+                <div class="skill-icon"><i class="fab fa-github"></i></div>
+                <span>GitHub</span>
               </div>
               <div class="skill-item">
-                <div class="skill-icon">
-                  <i class="fas fa-bug"></i>
-                </div>
-                <span>حل المشكلات</span>
+                <div class="skill-icon"><i class="fas fa-code"></i></div>
+                <span>Visual Studio Code</span>
+              </div>
+              <div class="skill-item">
+                <div class="skill-icon"><i class="fas fa-cube"></i></div>
+                <span>Webpack</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+            <h3>التدريب والمهارات المهنية</h3>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                <span>تدريس البرمجة والتدريب</span>
+              </div>
+              <div class="skill-item">
+                <div class="skill-icon"><i class="fas fa-clipboard-check"></i></div>
+                <span>التقييم العملي</span>
+              </div>
+              <div class="skill-item">
+                <div class="skill-icon"><i class="fas fa-user-graduate"></i></div>
+                <span>إرشاد المتدربين وتوجيههم</span>
+              </div>
+              <div class="skill-item">
+                <div class="skill-icon"><i class="fas fa-comments"></i></div>
+                <span>حل المشكلات والتواصل</span>
               </div>
             </div>
           </div>
@@ -242,20 +364,39 @@
     </section>
 
     <!-- Projects Section -->
-    <section class="section" style="background: rgba(241, 245, 249, 0.5)">
+    <section class="section" id="projects">
       <div class="container">
-        <h2 class="section-title" data-aos="fade-right">أعمالي ومشاريعي</h2>
+        <h2 class="section-title" data-aos="fade-right">أبرز المشاريع</h2>
         <div class="projects-grid">
           <div class="project-card" data-aos="fade-up">
             <div class="project-content">
-              <h3 style="color: var(--primary)">نظام تسجيل دخول متكامل</h3>
+              <div class="project-icon"><i class="fas fa-book-open"></i></div>
+              <h3>LumaCart | منصة تجارة إلكترونية متكاملة</h3>
               <p>
-                نظام تسجيل دخول وإنشاء حساب مع التحقق من البيانات في الوقت
-                الحقيقي
+                منصة لبيع الكتب وتبادلها مع خاصية محادثة فورية بين المستخدمين.
               </p>
               <div class="project-tags">
-                <span class="project-tag">HTML5</span>
-                <span class="project-tag">CSS3</span>
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">Express.js</span>
+                <span class="project-tag">MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-content">
+              <div class="project-icon"><i class="fas fa-user-lock"></i></div>
+              <h3>نظام تسجيل الدخول وإنشاء الحساب</h3>
+              <p>
+                واجهة متجاوبة لتسجيل الدخول وإنشاء الحساب مع التحقق من البيانات
+                في المتصفح، ومتوافقة مع Chrome وFirefox وEdge.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
                 <span class="project-tag">JavaScript</span>
               </div>
               <div class="project-links">
@@ -277,14 +418,17 @@
             </div>
           </div>
 
-          <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-card" data-aos="fade-up" data-aos-delay="200">
             <div class="project-content">
-              <h3 style="color: var(--primary)">بطاقة شخصية تفاعلية</h3>
-              <p>تصميم بطاقة شخصية متجاوبة مع تأثيرات حركية وتحريك سلس</p>
+              <div class="project-icon"><i class="fas fa-id-card"></i></div>
+              <h3>بطاقة تعريفية تفاعلية</h3>
+              <p>
+                بطاقة شخصية متحركة بعناصر بصرية تفاعلية وتأثيرات عند تمرير
+                المؤشر.
+              </p>
               <div class="project-tags">
-                <span class="project-tag">HTML5</span>
-                <span class="project-tag">CSS3</span>
-                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
               </div>
               <div class="project-links">
                 <a
@@ -309,87 +453,64 @@
     </section>
 
     <!-- Contact Section -->
-    <section class="section">
+    <section class="section section-alt" id="contact">
       <div class="container">
         <h2 class="section-title" data-aos="fade-right">تواصل معي</h2>
         <div class="contact-container">
           <div class="contact-info" data-aos="fade-up">
-            <h3 style="color: var(--primary); margin-bottom: 1.5rem">
-              معلومات التواصل
-            </h3>
+            <h3>معلومات التواصل</h3>
 
             <div class="contact-item">
-              <div class="contact-icon">
-                <i class="fas fa-envelope"></i>
-              </div>
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
               <div>
-                <h4 style="margin-bottom: 0.2rem">البريد الإلكتروني</h4>
-                <a
-                  href="mailto:yazedy511@gmail.com"
-                  style="color: var(--text); text-decoration: none"
-                  >yazedy511@gmail.com</a
-                >
+                <h4>البريد الإلكتروني</h4>
+                <a href="mailto:yazedy511@gmail.com">yazedy511@gmail.com</a>
               </div>
             </div>
 
             <div class="contact-item">
-              <div class="contact-icon">
-                <i class="fas fa-phone-alt"></i>
-              </div>
+              <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
               <div>
-                <h4 style="margin-bottom: 0.2rem">الهاتف</h4>
-                <a
-                  href="tel:+966536474608"
-                  style="color: var(--text); text-decoration: none"
-                  >966536474608</a
-                >
+                <h4>الهاتف</h4>
+                <a href="tel:+966536474608" dir="ltr">+966 536 474 608</a>
               </div>
             </div>
 
             <div class="contact-item">
-              <div class="contact-icon">
-                <i class="fab fa-whatsapp"></i>
-              </div>
+              <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
               <div>
-                <h4 style="margin-bottom: 0.2rem">واتساب</h4>
-                <a
-                  href="https://wa.me/966536474608"
-                  target="_blank"
-                  style="color: var(--text); text-decoration: none"
-                  >تواصل عبر واتساب</a
-                >
+                <h4>واتساب</h4>
+                <a href="https://wa.me/966536474608" target="_blank">تواصل عبر واتساب</a>
               </div>
             </div>
 
             <div class="contact-item">
-              <div class="contact-icon">
-                <i class="fab fa-linkedin-in"></i>
-              </div>
+              <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
               <div>
-                <h4 style="margin-bottom: 0.2rem">لينكدإن</h4>
-                <a
-                  href="https://linkedin.com/in/yazeed-alruqi"
-                  target="_blank"
-                  style="color: var(--text); text-decoration: none"
-                  >yazeed-alruqi</a
-                >
+                <h4>لينكدإن</h4>
+                <a href="https://linkedin.com/in/yazeed-alruqi" target="_blank">Yazeed Alruqi</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <h4>الموقع</h4>
+                <span>المملكة العربية السعودية</span>
               </div>
             </div>
 
             <a
               href="cv.pdf"
-              download="السيرة_الذاتية_يزيد_الروقي.pdf"
-              class="btn btn-primary"
-              style="width: 100%; margin-top: 2rem"
+              download="Yazeed_Alruqi_CV.pdf"
+              class="btn btn-primary btn-block"
             >
-              <i class="fas fa-download mr-2"></i> تحميل السيرة الذاتية
+              <i class="fas fa-download"></i> تحميل السيرة الذاتية
             </a>
           </div>
 
           <div class="contact-form" data-aos="fade-up" data-aos-delay="100">
-            <h3 style="color: var(--primary); margin-bottom: 1.5rem">
-              أرسل لي رسالة
-            </h3>
+            <h3>أرسل لي رسالة</h3>
             <form id="contactForm">
               <div class="form-group">
                 <input
@@ -429,8 +550,8 @@
                   required
                 ></textarea>
               </div>
-              <button type="submit" class="btn btn-primary" style="width: 100%">
-                <i class="fas fa-paper-plane mr-2"></i> إرسال الرسالة
+              <button type="submit" class="btn btn-primary btn-block">
+                <i class="fas fa-paper-plane"></i> إرسال الرسالة
               </button>
             </form>
           </div>
@@ -444,32 +565,20 @@
     <!-- Footer -->
     <footer class="footer">
       <div class="container">
-        <p style="font-size: 1.2rem; margin-bottom: 1.5rem">
+        <p class="footer-text">
           يزيد فيحان الروقي &copy; <span id="year"></span> | جميع الحقوق محفوظة
         </p>
         <div class="social-icons">
-          <a
-            href="https://wa.me/966536474608"
-            class="social-icon"
-            target="_blank"
-          >
+          <a href="https://wa.me/966536474608" class="social-icon" target="_blank" aria-label="واتساب">
             <i class="fab fa-whatsapp"></i>
           </a>
-          <a
-            href="https://linkedin.com/in/yazeed-alruqi"
-            class="social-icon"
-            target="_blank"
-          >
+          <a href="https://linkedin.com/in/yazeed-alruqi" class="social-icon" target="_blank" aria-label="لينكدإن">
             <i class="fab fa-linkedin-in"></i>
           </a>
-          <a
-            href="https://github.com/YD511"
-            class="social-icon"
-            target="_blank"
-          >
+          <a href="https://github.com/YD511" class="social-icon" target="_blank" aria-label="GitHub">
             <i class="fab fa-github"></i>
           </a>
-          <a href="mailto:yazedy511@gmail.com" class="social-icon">
+          <a href="mailto:yazedy511@gmail.com" class="social-icon" aria-label="البريد الإلكتروني">
             <i class="fas fa-envelope"></i>
           </a>
         </div>
@@ -478,7 +587,6 @@
 
     <!-- Scripts -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
     <script src="script.js"></script>
   </body>
 </html>

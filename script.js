@@ -55,3 +55,9 @@
       toast.classList.remove("show");
     }, 5000);
   });
+  // Navbar background on scroll
+  const navbar = document.getElementById("navbar");
+  const updateNavbar = () =>
+    navbar.classList.toggle("scrolled", window.scrollY > 40);
+  window.addEventListener("scroll", updateNavbar);
+  updateNavbar();
